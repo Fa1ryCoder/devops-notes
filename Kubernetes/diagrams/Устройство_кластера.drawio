@@ -1,0 +1,217 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Cluster layout" id="k8s-layout">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1920" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cluster" value="Kubernetes Cluster (пример: 1 control plane + 2 worker)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=24;spacingTop=14;fontSize=26;fillColor=none;dashed=1;strokeColor=#333333;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="1800" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" value="w1 (worker)  192.168.100.11" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=58;spacingTop=14;fontSize=18;fontStyle=1;fillColor=#FAFAFA;strokeColor=#666666;container=1;collapsible=0;" vertex="1" parent="cluster">
+          <mxGeometry x="30" y="70" width="480" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=node;connectable=0;" vertex="1" parent="w1">
+          <mxGeometry x="14" y="10" width="36" height="34.56" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1" value="cp1 (control plane)  192.168.100.10" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=58;spacingTop=14;fontSize=18;fontStyle=1;fillColor=#F4F8FE;strokeColor=#2875E2;container=1;collapsible=0;" vertex="1" parent="cluster">
+          <mxGeometry x="550" y="70" width="700" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=control_plane;connectable=0;" vertex="1" parent="cp1">
+          <mxGeometry x="14" y="10" width="36" height="34.56" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" value="w2 (worker)  192.168.100.12" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=58;spacingTop=14;fontSize=18;fontStyle=1;fillColor=#FAFAFA;strokeColor=#666666;container=1;collapsible=0;" vertex="1" parent="cluster">
+          <mxGeometry x="1290" y="70" width="480" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=node;connectable=0;" vertex="1" parent="w2">
+          <mxGeometry x="14" y="10" width="36" height="34.56" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_sys" value="Службы systemd (обычные процессы ОС, не поды)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="w1">
+          <mxGeometry x="30" y="60" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_kubelet" value="kubelet" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w1_sys">
+          <mxGeometry x="220" y="38" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_kubelet_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=kubelet;connectable=0;" vertex="1" parent="w1_kubelet">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_ctrd" value="containerd" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w1_sys">
+          <mxGeometry x="15" y="38" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_ctrd_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=etcd;connectable=0;" vertex="1" parent="w1_ctrd">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_sys" value="Службы systemd (обычные процессы ОС, не поды)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="cp1">
+          <mxGeometry x="30" y="60" width="640" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_kubelet" value="kubelet" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="cp1_sys">
+          <mxGeometry x="15" y="38" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_kubelet_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=kubelet;connectable=0;" vertex="1" parent="cp1_kubelet">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_ctrd" value="containerd" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="cp1_sys">
+          <mxGeometry x="375" y="38" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_ctrd_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=etcd;connectable=0;" vertex="1" parent="cp1_ctrd">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_sys" value="Службы systemd (обычные процессы ОС, не поды)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="w2">
+          <mxGeometry x="30" y="60" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_kubelet" value="kubelet" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w2_sys">
+          <mxGeometry x="15" y="38" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_kubelet_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=kubelet;connectable=0;" vertex="1" parent="w2_kubelet">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_ctrd" value="containerd" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w2_sys">
+          <mxGeometry x="220" y="38" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_ctrd_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=etcd;connectable=0;" vertex="1" parent="w2_ctrd">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_ds" value="Поды DaemonSet (по одному на каждую ноду)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="w1">
+          <mxGeometry x="30" y="470" width="420" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_kp" value="kube-proxy" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w1_ds">
+          <mxGeometry x="15" y="30" width="185" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_kp_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=k_proxy;connectable=0;" vertex="1" parent="w1_kp">
+          <mxGeometry x="10" y="2.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_cni" value="CNI-агент&lt;br&gt;(calico-node)" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w1_ds">
+          <mxGeometry x="220" y="30" width="185" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_cni_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="w1_cni">
+          <mxGeometry x="10" y="2.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_ds" value="Поды DaemonSet (по одному на каждую ноду)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="cp1">
+          <mxGeometry x="30" y="470" width="640" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_kp" value="kube-proxy" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="cp1_ds">
+          <mxGeometry x="15" y="30" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_kp_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=k_proxy;connectable=0;" vertex="1" parent="cp1_kp">
+          <mxGeometry x="10" y="2.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_cni" value="CNI-агент&lt;br&gt;(calico-node)" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="cp1_ds">
+          <mxGeometry x="375" y="30" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_cni_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="cp1_cni">
+          <mxGeometry x="10" y="2.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_ds" value="Поды DaemonSet (по одному на каждую ноду)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="w2">
+          <mxGeometry x="30" y="470" width="420" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_kp" value="kube-proxy" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w2_ds">
+          <mxGeometry x="15" y="30" width="185" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_kp_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=k_proxy;connectable=0;" vertex="1" parent="w2_kp">
+          <mxGeometry x="10" y="2.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_cni" value="CNI-агент&lt;br&gt;(calico-node)" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#ffffff;strokeColor=#2875E2;" vertex="1" parent="w2_ds">
+          <mxGeometry x="220" y="30" width="185" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_cni_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="w2_cni">
+          <mxGeometry x="10" y="2.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_app" value="Прикладные поды (сюда scheduler кладёт поды после kubectl apply)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="w1">
+          <mxGeometry x="30" y="210" width="420" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_p1" value="pod frontend" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="w1_app">
+          <mxGeometry x="15" y="50" width="185" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_p1_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="w1_p1">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_p2" value="pod backend" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="w1_app">
+          <mxGeometry x="220" y="50" width="185" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_p2_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="w1_p2">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_more" value="…и другие поды приложений. Лимит по умолчанию: 110 подов на ноду." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#666666;strokeColor=none;fillColor=none;" vertex="1" parent="w1_app">
+          <mxGeometry x="15" y="150" width="390" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_app" value="Прикладные поды (сюда scheduler кладёт поды после kubectl apply)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="w2">
+          <mxGeometry x="30" y="210" width="420" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_p1" value="pod backend" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="w2_app">
+          <mxGeometry x="15" y="50" width="185" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_p1_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="w2_p1">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_p2" value="pod backend" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="w2_app">
+          <mxGeometry x="220" y="50" width="185" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_p2_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;connectable=0;" vertex="1" parent="w2_p2">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_more" value="…и другие поды приложений. Лимит по умолчанию: 110 подов на ноду." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#666666;strokeColor=none;fillColor=none;" vertex="1" parent="w2_app">
+          <mxGeometry x="15" y="150" width="390" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cp1_static" value="Static pods: манифесты в /etc/kubernetes/manifests, запускает сам kubelet" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontSize=14;fontColor=#444444;fillColor=#ffffff;strokeColor=#9E9E9E;dashed=1;container=1;collapsible=0;" vertex="1" parent="cp1">
+          <mxGeometry x="30" y="210" width="640" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="kube-apiserver" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#DCE9FB;strokeColor=#2875E2;" vertex="1" parent="cp1_static">
+          <mxGeometry x="190" y="40" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="api_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=api;connectable=0;" vertex="1" parent="api">
+          <mxGeometry x="10" y="6.960000000000001" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="etcd" value="etcd" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#DCE9FB;strokeColor=#2875E2;" vertex="1" parent="cp1_static">
+          <mxGeometry x="15" y="140" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="etcd_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=etcd;connectable=0;" vertex="1" parent="etcd">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="sched" value="kube-scheduler" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#DCE9FB;strokeColor=#2875E2;" vertex="1" parent="cp1_static">
+          <mxGeometry x="220" y="140" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sched_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=sched;connectable=0;" vertex="1" parent="sched">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="cm" value="kube-controller-&lt;br&gt;manager" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=66;fontSize=15;fillColor=#DCE9FB;strokeColor=#2875E2;" vertex="1" parent="cp1_static">
+          <mxGeometry x="425" y="140" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cm_i" value="" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=c_m;connectable=0;" vertex="1" parent="cm">
+          <mxGeometry x="10" y="11.96" width="48" height="46.08" as="geometry" />
+        </mxCell>
+        <mxCell id="net" value="Сеть (пример): ноды 192.168.100.0/24  ·  поды 10.244.0.0/16 (раздаёт CNI)  ·  Service CIDR 10.96.0.0/12 (виртуальные ClusterIP). Диапазоны не должны пересекаться." style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#E8EAF6;strokeColor=#5C6BC0;" vertex="1" parent="cluster">
+          <mxGeometry x="30" y="670" width="1740" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cri_w1" value="CRI" style="html=1;rounded=0;strokeWidth=2;strokeColor=#555555;endArrow=classic;fontSize=13;fontColor=#333333;labelBackgroundColor=#ffffff;entryY=0.5;exitY=0.5;" edge="1" parent="1" source="w1_kubelet" target="w1_ctrd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cri_cp1" value="CRI" style="html=1;rounded=0;strokeWidth=2;strokeColor=#555555;endArrow=classic;fontSize=13;fontColor=#333333;labelBackgroundColor=#ffffff;entryY=0.5;exitY=0.5;" edge="1" parent="1" source="cp1_kubelet" target="cp1_ctrd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cri_w2" value="CRI" style="html=1;rounded=0;strokeWidth=2;strokeColor=#555555;endArrow=classic;fontSize=13;fontColor=#333333;labelBackgroundColor=#ffffff;entryY=0.5;exitY=0.5;" edge="1" parent="1" source="w2_kubelet" target="w2_ctrd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w1_api" value="6443" style="html=1;rounded=0;strokeWidth=2.5;strokeColor=#2875E2;endArrow=classic;fontSize=14;fontStyle=1;fontColor=#2875E2;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="w1_kubelet" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w2_api" value="6443" style="html=1;rounded=0;strokeWidth=2.5;strokeColor=#2875E2;endArrow=classic;fontSize=14;fontStyle=1;fontColor=#2875E2;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="w2_kubelet" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cp_start" value="запускает" style="html=1;rounded=0;strokeWidth=2;strokeColor=#8E24AA;dashed=1;endArrow=classic;fontSize=13;fontColor=#8E24AA;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cp1_kubelet" target="cp1_static">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="api_etcd" value="только он пишет в etcd" style="html=1;rounded=0;strokeWidth=2.5;strokeColor=#2875E2;endArrow=classic;fontSize=14;fontStyle=1;fontColor=#2875E2;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="api" target="etcd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sched_api" value="" style="html=1;rounded=0;strokeWidth=1.5;strokeColor=#888888;dashed=1;endArrow=classic;fontSize=13;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="sched" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cm_api" value="" style="html=1;rounded=0;strokeWidth=1.5;strokeColor=#888888;dashed=1;endArrow=classic;fontSize=13;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.85;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cm" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;Как читать схему&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1. Службы systemd&lt;/b&gt; (фиолетовые): containerd и kubelet стоят на каждой ноде и работают как обычные процессы ОС. Они стартуют раньше кластера. Упал kubelet, и ноды в кластере нет.&lt;br&gt;&lt;b&gt;2. Static pods&lt;/b&gt;: apiserver, etcd, scheduler и controller-manager описаны манифестами в /etc/kubernetes/manifests на cp1. kubelet читает эту папку и сам запускает поды, поэтому control plane поднимается, даже когда apiserver ещё не работает.&lt;br&gt;&lt;b&gt;3. DaemonSet&lt;/b&gt;: kube-proxy и CNI-агент работают на каждой ноде, включая cp1. Их создаёт уже сам кластер через apiserver (в отличие от static pods).&lt;br&gt;&lt;b&gt;4. Прикладные поды&lt;/b&gt; живут только на воркерах: на control plane стоит taint node-role.kubernetes.io/control-plane:NoSchedule, и scheduler туда обычные поды не кладёт.&lt;br&gt;&lt;b&gt;5. Связи&lt;/b&gt;: kubelet &amp;rarr; containerd по CRI (на одной ноде); kubelet воркеров &amp;rarr; apiserver по порту 6443 (синие стрелки); в etcd пишет только apiserver; scheduler и controller-manager тоже общаются только с apiserver.&lt;br&gt;&lt;br&gt;&lt;b&gt;Проверка на живом кластере:&lt;/b&gt; ls /etc/kubernetes/manifests &amp;nbsp;|&amp;nbsp; sudo crictl ps &amp;nbsp;|&amp;nbsp; kubectl get pods -A -o wide &amp;nbsp;|&amp;nbsp; systemctl status kubelet containerd" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;strokeColor=#999999;fillColor=#FFFFFF;spacing=14;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="860" width="1800" height="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
